@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    /* font-optical-sizing: auto; */
+    box-sizing: border-box;
+    
+    
+}
+header{
+    padding: 5px;
+    margin: 6px;
+    background-color: #1c2431;
+}
+.logo h3{
+    color: #E0E1DD;
+}
+nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 3px;
+}
+nav ul li{
+    list-style: none;
+    padding: 10px;
+    cursor: pointer;
+    /* transition: 1s; */
+    
+    
+}
+
+
+
+.container{
+    height: 85vh;
+    display: flex;
+}
+.section1{
+    
+    width: 60%;
+    height: 100%;
+    background-color: #1c2431;
+    
+}
+.section2{
+    width: 40%;
+    background-color: #7488a4;
+}
+.section1 h2{
+    color: #E0E1DD;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+footer{
+    text-align: center;
+    height: 60px;
+
+}
+footer p{
+    padding-top: 10px;
+}
+li a{
+    text-decoration: none;
+    color: #1c2431;
+}
+nav ul li a:hover{
+    color:#415A77;
+    /* border-bottom: 2px solid #0D1B2A ; */
+    /* border-radius: 0 0 0 25px; */
+}
+img{
+    height: 500px;
+    width: 500px;
+}
+
+
+.items p{
+    font-size: 1.2rem;
+    color: #7488a4;
+    padding-bottom: 20px;
+}
+.items{
+    /* position: absolute; */
+    height: 50%;
+    width: 50%;
+    margin-top: 300px;
+    margin-left: 100px;
+    
+}
+.items button{
+    background: none;
+    border: 2px solid #E0E1DD;
+    font-family: sans-serif;
+    text-transform: uppercase;
+    padding: 12px 20px;
+    min-width: 200px;
+    /* margin: 10px; */
+    color: #E0E1DD;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    
+}
+
+.items button:hover{
+    background-color: #E0E1DD;
+    color: #1c2431;
+}
+
+
+
+.code-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.code-icon-container svg {
+  width: 300px;
+  height: 300px;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  filter: drop-shadow(0 0 5px #ffffff20);
+  cursor: pointer;
+}
+
+.code-icon-container svg:hover {
+  transform: scale(1.15) rotate(2deg);
+  filter: drop-shadow(0 0 15px #ffffff80);
+}
